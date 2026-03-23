@@ -1,0 +1,57 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+  <title>Buzzistan - News & Entertainment</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {font-family: Arial; margin:0; background:#f4f4f4;}
+    header {background:#111; color:#fff; padding:15px; text-align:center;}
+    nav {background:#ff6600; padding:10px; text-align:center;}
+    nav a {color:white; margin:10px; text-decoration:none; font-weight:bold;}
+    .container {padding:20px;}
+    .card {background:white; padding:15px; margin:10px 0; border-radius:10px;}
+    footer {background:#111; color:#fff; text-align:center; padding:10px;}
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Buzzistan</h1>
+  <p>News | Entertainment | Online Earning</p>
+</header>
+
+<nav>
+  <a href="#">Home</a>
+  <a href="#">News</a>
+  <a href="#">Entertainment</a>
+  <a href="#">Earn Online</a>
+  <a href="#">About</a>
+  <a href="#">Contact</a>
+</nav>
+
+<div class="container">
+
+  <div class="card">
+    <h2>🔥 Latest News</h2>
+    <p>Yahan par aap apni news post likh sakte hain...</p>
+  </div>
+
+  <div class="card">
+    <h2>😂 Entertainment</h2>
+    <p>Memes, videos aur fun content yahan add karein...</p>
+  </div>
+
+  <div class="card">
+    <h2>💰 Earn Online</h2>
+    <p>Facebook earning, AI tools aur online income tips share karein...</p>
+  </div>
+
+</div>
+
+<footer>
+  <p>© 2026 Buzzistan | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
